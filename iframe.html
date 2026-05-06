@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<style>
+		body
+		{
+			margin: 0;
+			overflow: hidden;
+			display: flex;
+		}
+		div
+		{
+			width: 500px;
+			height: 600px;
+			text-align: center;
+			position: relative;
+		}
+		button
+		{
+			padding: 8px 15px;
+			font-size: 14px;
+			margin: 10px;
+			margin-top: 100px;
+			position: relative;
+		}
+		#sagok
+		{
+			margin-right: 240px;
+		}
+		#yazi
+		{
+			font-size: 25px;
+			margin-top: 100px;
+		}
+		.butonlar
+		{
+			position: fixed;
+		}
+	</style>
+	<script>
+		var sözler=["Kavagada fonksiyon çağırabiliyormuyuz?","Kod, espiri gibidir. Açıklamak zorundaysanız kötüdür.","Asla yanlış yapmamış insan, yeni hiç birşey denememiştir.","Mantık sizi A noktasından B noktasına götürür. Hayal gücü her yere.","Neden hiçbir zaman DOĞRU yapmak için vaktimiz yok da, YENİDEN yapmak için vaktimiz var?","Üretken bir programcının işe alınabilir olmasını beklemek, ilk bulunan programcının üretken olmasını beklemekten iyidir.","Tasarımda mükemmellik, ekleyecek bir şey kalmadığında değil, çıkaracak bir şey kalmadığında yakalanır.","Debug sırasında, acemiler hata giderici kod eklerler; uzmanlar ise kusurlu olan kodu çıkarırlar.","Yazılım, yapmasını söylediğiniz işi yapar, yapmasını istediğinizi değil.","Beta Latince'de 'Hala çalışmıyor' demektir.","İnternetten bulunan kodu canlıdaki koda yapıştırmak, yolda bulunan sakızı çiğnemek gibidir."]; //10
+
+			var indis=0;
+		function kaydir(n_ad)
+		{
+			if(n_ad=="sagok")
+			{
+			indis++;
+				if(indis==10)
+				{
+					indis=0;
+				}
+			}
+		
+		if(n_ad=="solok")
+		{
+			indis--;
+			if(indis==-1)
+			{
+				indis=9;
+			}
+		}
+		document.getElementById("yazi").innerHTML=sözler[indis];
+	}
+
+	</script>
+</head>
+<body>
+<div class="ana">
+
+<center>
+<h1 id="yazi">Kavagada fonksiyon çağırabiliyormuyuz?</h1>
+</center>
+<div class="butonlar">
+<button id="solok" onclick="kaydir('solok');">Önceki</button>
+<button id="sagok" onclick="kaydir('sagok');">Sonraki</button>
+</div>
+
+</div>
+</body>
+</html>

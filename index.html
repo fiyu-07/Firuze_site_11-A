@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+<style>
+		body
+		{
+			background-color: #1c0f45;
+		}
+		iframe
+		{
+			background-color: white;
+		}
+		button
+		{
+    		font-size: 20px;
+    		padding: 10px 10px;
+    		border-radius: 100px;
+    		position: absolute;
+    		bottom: 65px;
+    		left: 230px;
+    		border: 2px solid black;
+    		cursor: pointer;
+		}
+		#ana
+		{
+			position: relative;
+			width: 500px;
+		}
+
+		#telefon
+		{
+			width: 100%;
+		}
+
+		#ekran
+		{
+			position: absolute;
+			top: 112px;
+			left: 115px;
+			width: 273px;
+			height: 481px;
+			border: 2px solid black;
+			display: none;
+		}
+	</style>
+	<script>
+		function ac()
+		{
+		document.getElementById("ekran").style.display="block";
+		}
+	</script>
+</head>
+<body>
+
+<center>
+
+<div id="ana">
+
+<img src="telefon1.png" id="telefon">
+<iframe src="iframe.html" id="ekran"></iframe>
+<br>
+<button onclick="ac();">Aç</button>
+</div>
+
+</center>
+
+</body>
+</html>
